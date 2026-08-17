@@ -1,0 +1,23 @@
+{
+    "101": {
+        "account_number": "101",
+        "name": "Harsh Karmankar",
+        "account_type": "Current",
+        "balance": 104999.0,
+        "created_date": "2026-08-13 17:54:30"
+    },
+    "102": {
+        "account_number": "102",
+        "name": "anup ",
+        "account_type": "Current",
+        "balance": 5000.0,
+        "created_date": "2026-08-13 23:26:47"
+    },
+    "103": {
+        "account_number": "103",
+        "name": "Racheet",
+        "account_type": "Savings",
+        "balance": 115000.0,
+        "created_date": "2026-08-13 23:27:21"
+    }
+}

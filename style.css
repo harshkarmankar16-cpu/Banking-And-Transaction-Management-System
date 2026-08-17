@@ -1,0 +1,199 @@
+/* ==============================
+   MAIN APPLICATION
+   ============================== */
+
+.stApp {
+    background-color: #f4f7fb;
+}
+
+
+/* ==============================
+   MAIN TITLE
+   ============================== */
+
+.main-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #0b1f3a;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #607080;
+    margin-bottom: 30px;
+}
+
+
+/* ==============================
+   SIDEBAR
+   ============================== */
+
+section[data-testid="stSidebar"] {
+    background-color: #0b1f3a;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: white;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   HEADINGS
+   ============================== */
+
+h1 {
+    color: #0b1f3a !important;
+    font-weight: 800 !important;
+}
+
+h2 {
+    color: #163d6b !important;
+    font-weight: 700 !important;
+}
+
+h3 {
+    color: #24588a !important;
+}
+
+
+/* ==============================
+   KPI CARDS
+   ============================== */
+
+div[data-testid="stMetric"] {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    border: 1px solid #e1e8f0;
+    box-shadow: 0px 4px 12px rgba(11, 31, 58, 0.08);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #607080;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #0b1f3a;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+
+/* ==============================
+   BUTTONS
+   ============================== */
+
+.stButton > button {
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background-color: #1565c0;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #0b4f9c;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 12px rgba(21, 101, 192, 0.25);
+}
+
+
+/* ==============================
+   INPUT BOXES
+   ============================== */
+
+.stTextInput input,
+.stNumberInput input {
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus {
+    border-color: #1565c0;
+    box-shadow: 0 0 0 1px #1565c0;
+}
+
+
+/* ==============================
+   SELECT BOX
+   ============================== */
+
+div[data-baseweb="select"] > div {
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+
+/* ==============================
+   FORM CONTAINER
+   ============================== */
+
+div[data-testid="stForm"] {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #e1e8f0;
+    box-shadow: 0px 4px 15px rgba(11, 31, 58, 0.07);
+}
+
+
+/* ==============================
+   DATA TABLE
+   ============================== */
+
+div[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e1e8f0;
+    box-shadow: 0px 3px 10px rgba(11, 31, 58, 0.05);
+}
+
+
+/* ==============================
+   ALERTS
+   ============================== */
+
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+
+/* ==============================
+   DIVIDER
+   ============================== */
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #dce4ec;
+    margin: 25px 0;
+}
+
+
+/* ==============================
+   SIDEBAR FOOTER
+   ============================== */
+
+.sidebar-footer {
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 12px;
+    margin-top: 30px;
+}

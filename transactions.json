@@ -1,0 +1,83 @@
+[
+    {
+        "transaction_id": 1,
+        "account_number": "101",
+        "type": "Account Opening",
+        "amount": 1000.0,
+        "balance_after": 1000.0,
+        "description": "Initial account deposit",
+        "date": "2026-08-13 17:54:30"
+    },
+    {
+        "transaction_id": 2,
+        "account_number": "102",
+        "type": "Account Opening",
+        "amount": 10000.0,
+        "balance_after": 10000.0,
+        "description": "Initial account deposit",
+        "date": "2026-08-13 23:26:47"
+    },
+    {
+        "transaction_id": 3,
+        "account_number": "103",
+        "type": "Account Opening",
+        "amount": 15000.0,
+        "balance_after": 15000.0,
+        "description": "Initial account deposit",
+        "date": "2026-08-13 23:27:21"
+    },
+    {
+        "transaction_id": 4,
+        "account_number": "101",
+        "type": "Withdrawal",
+        "amount": 900.0,
+        "balance_after": 100.0,
+        "description": "Money withdrawn",
+        "date": "2026-08-14 00:07:25"
+    },
+    {
+        "transaction_id": 5,
+        "account_number": "101",
+        "type": "Withdrawal",
+        "amount": 100.0,
+        "balance_after": 0.0,
+        "description": "Money withdrawn",
+        "date": "2026-08-14 00:07:58"
+    },
+    {
+        "transaction_id": 6,
+        "account_number": "102",
+        "type": "Transfer Sent",
+        "amount": 5000.0,
+        "balance_after": 5000.0,
+        "description": "Transferred to 101",
+        "date": "2026-08-15 11:51:14"
+    },
+    {
+        "transaction_id": 7,
+        "account_number": "101",
+        "type": "Transfer Received",
+        "amount": 5000.0,
+        "balance_after": 5000.0,
+        "description": "Received from 102",
+        "date": "2026-08-15 11:51:14"
+    },
+    {
+        "transaction_id": 8,
+        "account_number": "103",
+        "type": "Deposit",
+        "amount": 100000.0,
+        "balance_after": 115000.0,
+        "description": "Money deposited",
+        "date": "2026-08-15 16:32:51"
+    },
+    {
+        "transaction_id": 9,
+        "account_number": "101",
+        "type": "Deposit",
+        "amount": 99999.0,
+        "balance_after": 104999.0,
+        "description": "Money deposited",
+        "date": "2026-08-15 16:33:56"
+    }
+]
